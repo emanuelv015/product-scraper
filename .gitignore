@@ -1,0 +1,25 @@
+# Python build, bytecode, environments and test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local configuration and crawler output
+.env
+.env.*
+scraped_data/
+*.log
+.DS_Store
+.idea/
+.vscode/
+.playwright/
+.tmp/
+pytest-of-*/
+pip-ephem-wheel-cache-*/
